@@ -1,5 +1,10 @@
 package es.cifpcarlosiii.ed1damdist.tarea4;
-
+/**
+ * Representa un perro, que es un mamífero concreto dentro de la jerarquía de animales.
+ * Añade comportamientos específicos como ladrar y gruñir.
+ * @author Jose
+ * @version 1.0
+ */
 public class Perro extends Mamifero {
 
     @Override

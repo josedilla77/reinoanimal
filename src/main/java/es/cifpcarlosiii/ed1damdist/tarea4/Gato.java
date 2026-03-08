@@ -1,4 +1,11 @@
 package es.cifpcarlosiii.ed1damdist.tarea4;
+/**
+ * Representa un gato, que es un mamífero concreto dentro de la jerarquía de animales.
+ * Añade el número de pelos y comportamientos específicos como maullar.
+ *
+ * @author Jose
+ * @version 1.0
+ */
 
 public class Gato extends Mamifero {
 

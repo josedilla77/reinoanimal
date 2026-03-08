@@ -1,5 +1,10 @@
 package es.cifpcarlosiii.ed1damdist.tarea4;
-
+/**
+ * Representa un animal genérico del que heredarán el resto de animales.
+ * Contiene el nombre del animal y métodos comunes como comer, dormir, etc.
+ * @autor Jose luis
+ * @version 1.0
+ */
 public class Animal {
     @Override
     public String toString() {
